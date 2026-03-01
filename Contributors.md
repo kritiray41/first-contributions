@@ -14,6 +14,7 @@
 - [ARES](https://github.com/phoenixcodeforces-blip)
 - [ASaHi Chin](https://github.com/Cxlyq)
 - [Aakash Chauhan](https://github.com/akashinedon)
+
 - [Aaliyah Raheem](https://github.com/aaliot)
 - [Aamir](https://github.com/AamirMNAamir)
 - [Aayush Patel](https://github.com/Aayush1302)
@@ -1099,3 +1100,4 @@ Rongxin Zhang
 - [Rayhan Islam Rabby](https://github.com/rayhanislamrabby)
 - Omnia Hussein
 -[HemawarshiniMahendran](https://github.com/Hemamahe07)
+-[kritiray](https://github.com/kritiray41)
